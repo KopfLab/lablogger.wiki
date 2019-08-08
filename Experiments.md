@@ -1,1 +1,1 @@
-Symbol: <i class="fas fa-info-circle"></i>
+Symbol: ![](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/cogs.png)
